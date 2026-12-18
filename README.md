@@ -1,43 +1,37 @@
-#PocketFM
+# Bluetooth Earbuds stand alone as FM.
 
-A compact, one-transistor regenerative FM receiver built around the BF494. Simple to build, low cost, and powered by just 6V.
+Bluetooth earbuds with standalone FM are wireless earbuds that can receive and play FM radio directly without requiring a smartphone or internet connection.
 
 
 Overview
 
-PocketFM is a beginner-friendly FM radio receiver that uses regenerative detection to get good sensitivity from a single transistor. A tuned LC circuit (L1 + FM gang capacitor) selects stations, while the Regen and RF Gain potentiometers let you fine-tune sensitivity and signal strength. No ICs are required, and the design fits on a small single-sided PCB.
+Bluetooth earbuds with standalone FM are designed to provide users with both wireless Bluetooth audio and FM radio functionality in a single compact device. The system integrates an FM receiver module with an existing Bluetooth earbud circuit, allowing users to listen to FM radio without connecting to a smartphone or using the internet.
+
+The earbuds support two audio modes:
+1. Bluetooth Mode: Plays music and audio from smartphones or other Bluetooth-enabled devices.
+2. FM Mode: Receives FM radio signals directly through the FM receiver module and plays them through the earbuds.
 
 Features
-Single BF494 transistor design
-Regenerative detection for high sensitivity
-Adjustable Regen and RF Gain controls
-Runs on a 6V supply
-No ICs required
-Compact single-sided PCB
-Audio output for headphones or an external amplifier
-Bill of Materials
-Ref	Value	Notes
-Q1	BF494	NPN RF transistor
-R	47kΩ (x2)	Bias / regen network
-R	2.2kΩ (x2)	
-R	1kΩ	Supply decoupling
-R	10kΩ	
-C	100µF	Electrolytic, supply filter
-C	4.7nF	
-C	4.7pF (x2)	Feedback / coupling
-C	1nF	
-C	22nF	
-C	100nF	Audio coupling
-L1	Hand-wound coil	Tank inductor
-RFC	RF choke	
-VC1	FM gang capacitor	Tuning
-RV1	Regen potentiometer	Regeneration control
-RV2	RF Gain potentiometer	Gain control
-J1	+6V, ANT, Audio terminals	Power, antenna, output
-Build Notes
-Solder low-profile parts first (resistors, small capacitors), then the transistor, choke, pots and gang capacitor.
-Wind L1 and the RFC to your chosen specs; the coil and gang capacitor together set the tuning range.
-Connect a short wire or telescopic antenna to ANT, a 6V supply to +6V, and headphones or an amplifier to Audio.
-Adjust Regen until the receiver sits just below the point of oscillation, then tune with the gang capacitor and trim with RF Gain.
+1. Dual Mode Operation: Supports both Bluetooth audio and standalone FM radio.
+2. Standalone FM Reception: Receives FM radio signals without requiring a smartphone or internet.
+3. Wireless Connectivity: Connects to smartphones and other Bluetooth-enabled devices.
+4. Compact Design: Small, lightweight, and portable for everyday use.
+5. Clear Audio Output: Delivers audio through built-in earbud speakers.
+6. Mode Switching: Allows users to switch between Bluetooth and FM modes.
+7. Low Power Consumption: Designed for efficient battery usage.
+8. Cost-Effective: Combines two audio functions in a single device.
+9. Easy Operation: Simple controls for convenient usage.
+10. Portable Entertainment: Provides access to music and FM radio while travelling
+
+Components
+1	Bluetooth Earbuds Circuit Board : Provides Bluetooth audio functionality.
+2	RDA5807 FM Receiver Module : Receives FM radio signals.
+3	Earbud Speakers	: Converts electrical audio signals into sound.
+4	Rechargeable Lithium-ion Battery	: Supplies power to the circuit.
+5	Charging Module	: Charges the rechargeable battery.
+6	Connecting Wires	: Connects the electronic components.
+7	Antenna Wire	: Helps receive FM radio signals.
+8	Push Buttons / Switches	: Controls power and mode selection.
+9	Capacitors and Resistors	: Supports circuit stability and signal conditioning.
 
 
